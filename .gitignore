@@ -1,0 +1,26 @@
+# Credenciais — NUNCA commitar
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Coleta
+checkpoint_processados.json
+coleta_log.txt
+coleta_err.txt
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/.vite/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
